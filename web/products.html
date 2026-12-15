@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusKart | Products</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: F1 · Catalogue. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusKart</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cartCount" class="badge bg-warning text-dark">0</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="orders.html">My Orders</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>Shop products</h1>
+
+        <!-- F1 · step 1: a search box and a category dropdown side by side (Flexbox).
+             Dropdown options: All categories, Stationery, Books, Gadgets, Merchandise.
+             Give them ids now: id="searchBox" and id="categorySelect" (Week 2 needs them). -->
+        <div class="search-bar">
+            <!-- TODO: <input type="search" ...> and <select ...> -->
+        </div>
+
+        <!-- F1 · steps 2 and 3: 8 product cards in a CSS Grid (1 per row on a phone, 4 on a laptop).
+             Each card: picture (images/p01.svg …), name, price, stock note, "Add to cart" button.
+             The grid CSS is in weekly-tasks/week-01-responsive-website/README.md.
+             Week 2: your JavaScript will fill this div, so keep the id. -->
+        <div id="productGrid" class="product-grid">
+            <!-- TODO: 8 product cards -->
+        </div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusKart · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js and your own script file here. -->
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusKart | Home</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: whole squad, together. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusKart</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cartCount" class="badge bg-warning text-dark">0</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="orders.html">My Orders</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <!-- Together, Week 1 · step 1: a welcome banner.
+             Big heading "Your college store, open 24×7", one line of text, a "Shop now" button to products.html.
+             Tip: Bootstrap classes p-5, mb-4, rounded-3, bg-white, btn btn-lg. -->
+        <section class="p-4 mb-4 bg-white rounded-3">
+            <h1>Your college store, open 24×7</h1>
+            <p>Notebooks, books, gadgets and college merchandise, delivered to your hostel.</p>
+            <!-- TODO: Shop now button -->
+        </section>
+
+        <!-- Together, Week 1 · step 2: "Shop by category" with four tiles:
+             Stationery, Books, Gadgets, Merchandise.
+             Tip: a Bootstrap row with col-6 col-md-3 for each tile (2 per row on a phone, 4 on a laptop). -->
+        <h2>Shop by category</h2>
+        <!-- TODO: four category tiles -->
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusKart · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js and your own script file here. -->
+</body>
+</html>

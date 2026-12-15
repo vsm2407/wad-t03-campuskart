@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusKart | Cart</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: F2 · Cart & Checkout. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusKart</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="cart.html">Cart <span id="cartCount" class="badge bg-warning text-dark">0</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="orders.html">My Orders</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>Your cart</h1>
+
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <!-- F2 · step 1: a cart table with 2 typed-in rows:
+                     Long Notebook (200 pages) ₹65 × 2 = ₹130 · Blue Gel Pens (pack of 5) ₹50 × 1 = ₹50.
+                     Columns: Product, Price, Qty, Total, and a Remove button. -->
+                <table class="table">
+                    <!-- TODO -->
+                </table>
+
+                <!-- F2 · step 3: a checkout form: Full name *, Mobile number *, Delivery address *,
+                     the line "Payment: Cash on delivery", and a "Place order" button.
+                     Give the inputs ids now: fullName, mobile, address (Week 2 needs them). -->
+                <h2>Delivery details</h2>
+                <form id="checkoutForm">
+                    <!-- TODO -->
+                </form>
+            </div>
+
+            <div class="col-lg-4">
+                <!-- F2 · step 2: the bill box: Items ₹180 · Delivery ₹40 · Total ₹220,
+                     and the line "Free delivery from ₹500". -->
+                <div class="card p-3">
+                    <h2 class="h5">Bill</h2>
+                    <!-- TODO -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusKart · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js and your own script file here. -->
+</body>
+</html>

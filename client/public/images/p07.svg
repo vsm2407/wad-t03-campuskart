@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Data Structures Made Simple">
+<rect width="400" height="300" rx="24" fill="#DCEAFF"/>
+<circle cx="200" cy="112" r="86" fill="#ffffff" opacity="0.55"/>
+<svg x="140" y="52" width="120" height="120" stroke="currentColor" fill="none" stroke-width="1.6" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" color="#2759B8" style="color:#2759B8" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
+<text x="200" y="250" text-anchor="middle" font-family="Poppins, 'DM Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#2759B8">Data Structures Made Simple</text>
+</svg>

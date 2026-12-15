@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Scientific Calculator">
+<rect width="400" height="300" rx="24" fill="#FFE3D3"/>
+<circle cx="200" cy="112" r="86" fill="#ffffff" opacity="0.55"/>
+<svg x="140" y="52" width="120" height="120" stroke="currentColor" fill="none" stroke-width="1.6" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" color="#C2521A" style="color:#C2521A" xmlns="http://www.w3.org/2000/svg"><rect width="16" height="20" x="4" y="2" rx="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="16" x2="16" y1="14" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg>
+<text x="200" y="250" text-anchor="middle" font-family="Poppins, 'DM Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#C2521A">Scientific Calculator</text>
+</svg>

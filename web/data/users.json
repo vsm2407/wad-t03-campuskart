@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "u1",
+    "name": "Priya",
+    "email": "priya@campuskart.test",
+    "role": "SHOPPER"
+  },
+  {
+    "_id": "u2",
+    "name": "Arjun",
+    "email": "arjun@campuskart.test",
+    "role": "SHOPPER"
+  },
+  {
+    "_id": "u3",
+    "name": "Sana",
+    "email": "sana@campuskart.test",
+    "role": "SHOPPER"
+  },
+  {
+    "_id": "u4",
+    "name": "Kiran",
+    "email": "kiran@campuskart.test",
+    "role": "SHOPPER"
+  },
+  {
+    "_id": "u5",
+    "name": "Store Admin",
+    "email": "admin@campuskart.test",
+    "role": "ADMIN"
+  }
+]

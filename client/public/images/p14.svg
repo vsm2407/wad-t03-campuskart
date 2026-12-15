@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Power Bank 10000 mAh">
+<rect width="400" height="300" rx="24" fill="#D9F4EA"/>
+<circle cx="200" cy="112" r="86" fill="#ffffff" opacity="0.55"/>
+<svg x="140" y="52" width="120" height="120" stroke="currentColor" fill="none" stroke-width="1.6" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" color="#0A7A62" style="color:#0A7A62" xmlns="http://www.w3.org/2000/svg"><path d="M15 7h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"></path><path d="M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1"></path><path d="m11 7-3 5h4l-3 5"></path><line x1="22" x2="22" y1="11" y2="13"></line></svg>
+<text x="200" y="250" text-anchor="middle" font-family="Poppins, 'DM Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0A7A62">Power Bank 10000 mAh</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Wireless Mouse">
+<rect width="400" height="300" rx="24" fill="#D9F4EA"/>
+<circle cx="200" cy="112" r="86" fill="#ffffff" opacity="0.55"/>
+<svg x="140" y="52" width="120" height="120" stroke="currentColor" fill="none" stroke-width="1.6" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" color="#0A7A62" style="color:#0A7A62" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="2" width="14" height="20" rx="7"></rect><path d="M12 6v4"></path></svg>
+<text x="200" y="250" text-anchor="middle" font-family="Poppins, 'DM Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0A7A62">Wireless Mouse</text>
+</svg>

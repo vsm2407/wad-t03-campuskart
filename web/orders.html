@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusKart | My Orders</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Owner: F3 · Orders. Task steps: weekly-tasks/week-01-responsive-website/README.md -->
+    <!-- Shared navigation (same on every page). -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CampusKart</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cartCount" class="badge bg-warning text-dark">0</span></a></li>
+                    <li class="nav-item"><a class="nav-link active" href="orders.html">My Orders</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1>My orders</h1>
+
+        <!-- F3 · step 1: four filter buttons: All, Placed, Shipped, Delivered. -->
+        <div class="mb-3">
+            <!-- TODO -->
+        </div>
+
+        <!-- F3 · steps 2 and 3: Priya's 3 orders as cards (Flexbox), each with a coloured status badge:
+             CK-1007 · 5 Dec 2026 · ₹220 · Placed (blue)
+             CK-1004 · 28 Nov 2026 · ₹648 · Shipped (orange)
+             CK-1001 · 18 Nov 2026 · ₹550 · Delivered (green)
+             Week 2: your JavaScript will fill this div, so keep the id. -->
+        <div id="orderList">
+            <!-- TODO: 3 order cards -->
+        </div>
+    </main>
+
+    <footer class="container py-3">
+        <p>CampusKart · WAD Capstone</p>
+    </footer>
+
+    <!-- Bootstrap's own script powers the ☰ menu (and, from Week 2, the modal and collapse). -->
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <!-- Week 2: add js/data.js and your own script file here. -->
+</body>
+</html>

@@ -1,0 +1,21 @@
+/* Shared CampusKart colours. Add your own styles as you learn CSS. */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f3;
+    color: #24243a;
+}
+
+.navbar-brand {
+    color: #ffad70;
+    font-weight: bold;
+}
+
+h1, h2 {
+    color: #a83e12;
+}
+
+footer {
+    border-top: 1px solid #e4d9d1;
+}
+
+/* Add your Flexbox, Grid and responsive media queries here. */

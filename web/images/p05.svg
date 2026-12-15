@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Engineering Drawing Kit">
+<rect width="400" height="300" rx="24" fill="#FFE3D3"/>
+<circle cx="200" cy="112" r="86" fill="#ffffff" opacity="0.55"/>
+<svg x="140" y="52" width="120" height="120" stroke="currentColor" fill="none" stroke-width="1.6" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" color="#C2521A" style="color:#C2521A" xmlns="http://www.w3.org/2000/svg"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"></path><path d="m14.5 12.5 2-2"></path><path d="m11.5 9.5 2-2"></path><path d="m8.5 6.5 2-2"></path><path d="m17.5 15.5 2-2"></path></svg>
+<text x="200" y="250" text-anchor="middle" font-family="Poppins, 'DM Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#C2521A">Engineering Drawing Kit</text>
+</svg>

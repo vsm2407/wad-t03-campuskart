@@ -1,0 +1,29 @@
+/* CampusKart colours (same as web/css/style.css). */
+body {
+  background-color: #fff8f3;
+  color: #24243a;
+}
+
+.navbar-brand {
+  color: #ffad70 !important;
+  font-weight: bold;
+}
+
+h1, h2 {
+  color: #a83e12;
+}
+
+.btn-ck {
+  background-color: #e8651a;
+  border-color: #e8651a;
+  color: #fff;
+}
+
+.btn-ck:hover {
+  background-color: #a83e12;
+  color: #fff;
+}
+
+.price {
+  font-weight: bold;
+}
